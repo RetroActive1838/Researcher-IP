@@ -1,0 +1,20 @@
+
+{
+  "schemaVersion": 1,
+  "id": "ip_research",
+  "version": "${version}",
+  "name": "IP-Research",
+  "description": "Admin-only IP geolocation lookup command.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.hromance.ipresearch.IPResearch"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
